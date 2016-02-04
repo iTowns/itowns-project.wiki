@@ -12,6 +12,6 @@ Support
 
 Find the iTowns team here : 
 
-* Developer's mailing list : SOON
-* User's mailing list : SOON
-* IRC : #itowns on Freenode ( irc.freenode.org or use [the WebIRC](https://webchat.freenode.net/) )
+* User's mailing list : https://lists.osgeo.org/mailman/listinfo/itowns-user (  [Access the Archives](https://lists.osgeo.org/pipermail/itowns-user/) )
+* Developer's mailing list : https://lists.osgeo.org/mailman/listinfo/itowns-dev ( [Access the Archives](https://lists.osgeo.org/pipermail/itowns-dev/) )
+* IRC : #itowns on Freenode ( irc.freenode.org or use [the WebIRC](https://webchat.freenode.net/?channels=itowns) )
