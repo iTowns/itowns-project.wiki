@@ -7,6 +7,9 @@ You will find information here about :
 
 * [[First iTowns Code Sprint February 2016|CodeSprint1_feb2016]]
 
+iTowns releases :
+* [[iTowns V1.0 Release](ReleaseV1.0.md)
+
 Support
 -------
 
@@ -15,3 +18,20 @@ Find the iTowns team here :
 * User's mailing list : https://lists.osgeo.org/mailman/listinfo/itowns-user (  [Access the Archives](https://lists.osgeo.org/pipermail/itowns-user/) )
 * Developer's mailing list : https://lists.osgeo.org/mailman/listinfo/itowns-dev ( [Access the Archives](https://lists.osgeo.org/pipermail/itowns-dev/) )
 * IRC : #itowns on Freenode ( irc.freenode.org or use [the WebIRC](https://webchat.freenode.net/?channels=itowns) )
+
+Commercial support is available with [Oslandia](http://www.oslandia.com) : infos+itowns@oslandia.com
+
+Contributing
+------------
+
+iTowns development currently takes place on [Version 1](https://github.com/iTowns/itowns).
+
+In parallel, work is progressing on the next generation of iTowns, [Version 2](https://github.com/iTowns/itowns2).
+
+For version 1 you can refer to :
+* GitHub issues : https://github.com/iTowns/itowns/issues
+
+For version 2 you can refer to :
+* GitHub issues : https://github.com/iTowns/itowns2/issues
+* [The contributor's guideline](https://github.com/iTowns/itowns2/blob/master/CONTRIBUTING.md)
+
