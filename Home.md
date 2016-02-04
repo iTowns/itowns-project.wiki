@@ -8,7 +8,8 @@ You will find information here about :
 * [[First iTowns Code Sprint February 2016|CodeSprint1_feb2016]]
 
 iTowns releases :
-* [[iTowns V1.0 Release](ReleaseV1.0.md)
+
+* [[iTowns V1.0 Release|ReleaseV1.0.md]]
 
 Support
 -------

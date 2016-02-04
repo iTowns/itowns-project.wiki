@@ -6,9 +6,9 @@ iTowns is a web framework written in Javascript/WebGL for visualisation of 3D ge
 
 Version 1.0 is the first opensource release of iTowns. It is the core of the original iTowns application developped during the last years at IGN MATIS research laboratory.
 
-Screenshot : http://itowns.github.io/images/sample_itowns.jpg
-Video :      https://vimeo.com/154052505
-Website :    https://itowns.github.io
+* Screenshot : http://itowns.github.io/images/sample_itowns.jpg
+* Video :      https://vimeo.com/154052505
+* Website :    https://itowns.github.io
 
 This version provides the following features :
 
