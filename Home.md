@@ -6,6 +6,7 @@ This is the main place for collaborative knowledge base.
 You will find information here about : 
 
 * [[First iTowns Code Sprint February 2016|CodeSprint1_feb2016]]
+* [[Second iTowns Code Sprint 2016|CodeSprint2_2016]]
 
 iTowns releases :
 
