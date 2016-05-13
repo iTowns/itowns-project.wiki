@@ -8,11 +8,11 @@ The codesprint starts at :question: , until we are exhausted. Expect an end of e
 
 ## Location
 
-One option : 
+One potential option : 
 - http://lapepiniere.info/
 
 Getting there
-- TBDhttp://lapepiniere.info/
+- TBD
 
 ## Funding
 
