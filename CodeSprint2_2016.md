@@ -6,6 +6,22 @@
 
 The codesprint starts at :question: , until we are exhausted. Expect an end of event :question: 
 
+## Location
+
+One option : 
+- http://lapepiniere.info/
+
+Getting there
+- TBDhttp://lapepiniere.info/
+
+## Funding
+
+If we want to host the CS at a specific place ( e.g. La Pepinière ), we have to find some funding or people will have to pay for their accomodation & food.
+
+Estimated budget : ~150€ / person / day ( bed & food ) => 4500€ for 10 people for 3 days
+
+We may also try to find some sponsors for the CS
+
 ## What you need to bring
  
 * A laptop with working JS environment
@@ -38,6 +54,7 @@ Who's coming, what you intend to work on :
 Things we have to organize to make this event happening : 
 - [X] Find a date ( -> vpi )
 - [ ] Ensure location
+- [ ] Establish a budget ( -> mbredif, vpi )
 - [ ] Snacks & coffee
 - [ ] T-shirts &| other marketing items ? ( -> Alexandre & IGN communication)
 
