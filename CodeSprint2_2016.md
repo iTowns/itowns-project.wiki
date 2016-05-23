@@ -1,26 +1,21 @@
 # 2nd iTowns code sprint 
 
-* When : 3 days 5-7 of July, 2016
-* Where : TBD
+* When : 3 days 6-8 of July, 2016
+* Where : IGN, Saint Mandé, Ile-de-France
 * Where precisely : TBD :question: 
 
 The codesprint starts at :question: , until we are exhausted. Expect an end of event :question: 
 
 ## Location
 
-One potential option : 
-- http://lapepiniere.info/
-
 Getting there
-- TBD
+- Metro Line 1, stop at "Saint Mandé"
 
 ## Funding
 
-If we want to host the CS at a specific place ( e.g. La Pepinière ), we have to find some funding or people will have to pay for their accomodation & food.
-
-Estimated budget : ~150€ / person / day ( bed & food ) => 4500€ for 10 people for 3 days
-
-We may also try to find some sponsors for the CS
+- Generously hosted by IGN.
+- Access to IGN restaurant ( ~10€/meal)
+- Snacks & coffee provided by IGN
 
 ## What you need to bring
  
