@@ -1,7 +1,7 @@
 # 2nd iTowns Code Sprint & Git Course
 
 * When : 3 days 6-8 of July, 2016. 
-* Where : IGN,73 Avenue de Paris, 94160 Saint-Mandé, Ile-de-France ( [here](http://www.openstreetmap.org/#map=19/48.84570/2.42442) / [there](http://tab.geoportail.fr/?c=2.4243301700853386,48.845337231197554&z=19&l0=ORTHOIMAGERY.ORTHOPHOTOS:WMTS(1)&l1=GEOGRAPHICALGRIDSYSTEMS.MAPS:WMTS(1)&permalink=yes) )
+* Where : IGN, 73 Avenue de Paris, 94160 Saint-Mandé, Ile-de-France ( [here](http://www.openstreetmap.org/#map=19/48.84570/2.42442) / [there](http://tab.geoportail.fr/?c=2.4243301700853386,48.845337231197554&z=19&l0=ORTHOIMAGERY.ORTHOPHOTOS:WMTS(1)&l1=GEOGRAPHICALGRIDSYSTEMS.MAPS:WMTS(1)&permalink=yes) )
 * Where precisely : IGNFab, Building B, 5th Floor
 
 ## Planning
@@ -43,15 +43,18 @@ Approximate schedule :
 ## Main Goals Code Sprint
 
 V1
-- [ ] Report usage, bugs, communication
+- [ ] Review, report usage, bugs, communication
 - [ ] ...
 
 V2
 - [ ] Expose current state
 - [ ] Context, external use cases
-- [ ] Context, external use cases
-- [ ] Context, external use cases
-- [ ] Context, external use cases
+- [ ] Update Roadmap
+- [ ] Architectures
+- [ ] Services (3D, imagery...)
+- [ ] Demos, samples, documentation
+- [ ] Communication material
+- [ ] ...
 
 ## Attendees
 
