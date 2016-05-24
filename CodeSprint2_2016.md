@@ -77,6 +77,7 @@ Who's coming, what you intend to work on :
 * Gregoire Maillet
 * Didier Richard
 * Gilles Cébélieu
+* Antoine Masse
 
 
 ## TODO's
