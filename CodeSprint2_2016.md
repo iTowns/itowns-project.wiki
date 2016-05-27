@@ -54,6 +54,7 @@ V2
 - [ ] Services (3D, imagery...)
 - [ ] Demos, samples, documentation
 - [ ] Communication material
+- [ ] Webkit compatibility for QGIS integration
 - [ ] ...
 
 ## Attendees
