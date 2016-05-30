@@ -79,6 +79,7 @@ Who's coming, what you intend to work on :
 * Didier Richard
 * Gilles Cébélieu
 * Antoine Masse
+* Mirela Konini
 
 
 ## TODO's
