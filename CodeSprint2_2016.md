@@ -5,6 +5,7 @@
 * Where precisely : IGNFab, Building B, 5th Floor
 
 ## Planning
+
 * Wednesday 6th of July: Git Course, 10:30 - 5:00 pm
 * Thursday 7th - friday 8th: Code Sprint, 9:45 - 5:45 pm
 
@@ -15,7 +16,7 @@ Getting there
 
 ## Funding
 
-- Generously hosted by IGN.
+- Generously hosted by IGN / IGNFab.
 - Access to IGN restaurant ( ~10€/meal)
 - Snacks & coffee provided by IGN
 
@@ -28,6 +29,7 @@ Getting there
 * Good mood :-)
 
 ## Git Course description by Thomas Broyer (wed 6th)
+
 Approximate schedule :
 
 * 10:30 Gathering of the tribe
@@ -47,14 +49,21 @@ V1
 - [ ] ...
 
 V2
-- [ ] Expose current state
-- [ ] Context, external use cases
-- [ ] Update Roadmap
-- [ ] Architectures
-- [ ] Services (3D, imagery...)
-- [ ] Demos, samples, documentation
-- [ ] Communication material
-- [ ] Webkit compatibility for QGIS integration
+- Discussions 
+  - [ ] Expose current state
+  - [ ] Context, external use cases
+  - [ ] Update Roadmap
+  - [ ] Architectures
+  - [ ] Services (3D, imagery...)
+- Code
+  - [ ] Have a self-contained demo like for V1
+  - [ ] Demos, samples, documentation
+  - [ ] Potree integration for PointCloud
+  - [ ] Webkit compatibility for QGIS integration
+- Infrastructure
+  - [ ] Improve packaging, tests, CI
+- Project
+  - [ ] Communication material
 - [ ] ...
 
 ## Attendees
@@ -68,6 +77,7 @@ Who's coming, what you intend to work on :
 
 * Jérémy Gaillard (Oslandia)
 * Vincent Mora (Oslandia)
+* Pierre-Éric Pelloux-Prayer (Oslandia)
 * Alexandre Devaux (IGN/Research)
 * Thomas Broyer (AtolCD)
 * Elias Couppé
@@ -87,9 +97,9 @@ Who's coming, what you intend to work on :
 Things we have to organize to make this event happening : 
 - [X] Find a date ( -> vpi )
 - [X] Ensure location
-- [ ] Establish a budget ( -> mbredif, vpi )
 - [X] Snacks & coffee
-- [ ] T-shirts &| other marketing items ? ( -> Alexandre & IGN communication)
+- [ ] Secure Internet access ( who ? )
+- [ ] T-shirts, stickers &| other marketing items ? ( -> Alexandre & IGN communication)
 
 ## FAQ
 
