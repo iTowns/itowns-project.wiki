@@ -37,3 +37,7 @@ For version 2 you can refer to :
 * GitHub issues : https://github.com/iTowns/itowns2/issues
 * [The contributor's guideline](https://github.com/iTowns/itowns2/blob/master/CONTRIBUTING.md)
 
+Other
+-----
+
+[iTowns in OSGeo Live DVD](itowns_livedvd)
