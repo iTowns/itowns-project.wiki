@@ -98,7 +98,7 @@ Things we have to organize to make this event happening :
 - [X] Find a date ( -> vpi )
 - [X] Ensure location
 - [X] Snacks & coffee
-- [ ] Secure Internet access ( who ? )
+- [X] Secure Internet access ( who ? )
 - [ ] T-shirts, stickers &| other marketing items ? ( -> Alexandre & IGN communication)
 
 ## FAQ
