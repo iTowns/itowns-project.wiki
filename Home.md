@@ -12,6 +12,11 @@ iTowns releases :
 
 * [[iTowns V1.0 Release|ReleaseV1.0.md]]
 
+Course of action:
+
+* [Roadmap](https://github.com/iTowns/itowns-project/wiki/Roadmap)
+
+
 Support
 -------
 
