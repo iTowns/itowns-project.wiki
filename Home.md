@@ -14,7 +14,7 @@ iTowns releases :
 
 Course of action:
 
-* [Roadmap](https://github.com/iTowns/itowns-project/wiki/Roadmap)
+* itowns V2 [Roadmap](https://github.com/iTowns/itowns-project/wiki/Roadmap)
 
 
 Support
