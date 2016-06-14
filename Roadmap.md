@@ -6,6 +6,8 @@ In progress
 - Make clean WFS and WMS providers
 - Create generic 3D layer
 - Improve building box handling with KMLTree/Collada
+- Planar projection
+- API, doc and examples
 
 Next
 - Finalize Oriented Images projection
