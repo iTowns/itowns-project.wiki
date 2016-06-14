@@ -1,7 +1,7 @@
-All the work is now done exclusively on iTowns 2.
+All the work is now done exclusively on iTowns V2.
 
 In progress
-- Optimizing itownsV2 rendering speed
+- Optimizing itowns rendering speed
 - General debug ([issues](https://github.com/iTowns/itowns2/issues))
 - Make clean WFS and WMS providers
 - Create generic 3D layer
