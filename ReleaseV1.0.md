@@ -45,4 +45,5 @@ iTowns is currently maintained by IGN ( http://www.ign.fr ) and Oslandia ( http:
 
 Should you wish to have more information or need support, please contact 
 
-projet-itowns@ign.fr, infos+itowns@oslandia.com
+projet-itowns@ign.fr 
+infos+itowns@oslandia.com
