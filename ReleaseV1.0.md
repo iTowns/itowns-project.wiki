@@ -43,8 +43,6 @@ iTowns is an original work from French IGN, MATIS research laboratory. It has be
 
 iTowns is currently maintained by IGN ( http://www.ign.fr ) and Oslandia ( http://www.oslandia.com )
 
-For technical information and support, please contact 
+If you need more information and support, please contact 
 
-projet-itowns@ign.fr 
-
-infos+itowns@oslandia.com
+alexandre.devaux@ign.fr 
