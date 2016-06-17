@@ -33,7 +33,7 @@ https://github.com/iTowns/itowns/releases/tag/v1.0
 
 iTowns is an OpenSource project, opened to contributions from anyone in the community. You can fork the [project on GitHub](https://github.com/iTowns/itowns) and send Pull Request, and we will be pleased to integrate them. Do not hesitate to consult the [iTowns wiki](https://github.com/iTowns/itowns-project/wiki) for general informations on how to contribute.
 
-On the 3d and 4th of February, 2016, the iTowns project held a codesprint, hosted by IGNFab in Paris. It gathered around 15 developers and enabled to finalize the 1.0 release, work on iTowns project organization, documentation and demos, as well as design and test new features for the next generation of the iTowns framework. A PSC has been formed, with Alexandre Devaux (IGN) [alexandre.devaux@ign.fr] as chair.
+On the 3d and 4th of February, 2016, the iTowns project held a codesprint, hosted by IGNFab in Paris. It gathered around 15 developers and enabled to finalize the 1.0 release, work on iTowns project organization, documentation and demos, as well as design and test new features for the next generation of the iTowns framework. A PSC has been formed, with [Alexandre Devaux (IGN)] (alexandre.devaux@ign.fr) as chair.
 
 This collaboration has been fruitful, and is a good kick-off for all developers willing to work together on 3D geospatial data visualization.
 
