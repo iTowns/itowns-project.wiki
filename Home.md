@@ -26,7 +26,11 @@ Find the iTowns team here :
 * Developer's mailing list : https://lists.osgeo.org/mailman/listinfo/itowns-dev ( [Access the Archives](https://lists.osgeo.org/pipermail/itowns-dev/) )
 * IRC : #itowns on Freenode ( irc.freenode.org or use [the WebIRC](https://webchat.freenode.net/?channels=itowns) )
 
-Commercial support is available with [Oslandia](http://www.oslandia.com) : infos+itowns@oslandia.com
+Commercial support is available:
+
+ - with [IGN](http://www.ign.fr) : marketingpro@ign.fr 
+
+ - with [Oslandia](http://www.oslandia.com) : infos+itowns@oslandia.com
 
 Contributing
 ------------
