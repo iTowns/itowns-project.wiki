@@ -80,6 +80,8 @@ Who's coming, what you intend to work on :
 * Pierre-Éric Pelloux-Prayer (Oslandia)
 * Alexandre Devaux (IGN/Research)
 * Thomas Broyer (AtolCD)
+  * Git training
+  * I'll only be present on Wednesday.
 * Elias Couppé
 * Mathieu Brédif
 * Quoc Dinh Nguyen
