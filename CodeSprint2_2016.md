@@ -90,6 +90,7 @@ Who's coming, what you intend to work on :
 * Gilles Cébélieu
 * Antoine Masse
 * Mirela Konini
+* Vincent De Oliveira
 
 
 ## TODO's
