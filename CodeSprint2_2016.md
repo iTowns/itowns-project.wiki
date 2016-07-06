@@ -91,6 +91,8 @@ Who's coming, what you intend to work on :
 * Didier Richard
 * Gilles Cébélieu
 * Antoine Masse
+  * Rising water with tidal data
+  * Demo 
 * Mirela Konini
 * Vincent De Oliveira
 
