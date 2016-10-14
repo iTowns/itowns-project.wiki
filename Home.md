@@ -7,6 +7,7 @@ You will find information here about :
 
 * [[First iTowns Code Sprint February 2016|CodeSprint1_feb2016]]
 * [[Second iTowns Code Sprint 2016|CodeSprint2_2016]]
+* [[3d iTowns Code Sprint 2017|CodeSprint3_2017]]
 
 iTowns releases :
 
