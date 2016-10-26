@@ -8,6 +8,7 @@ In progress
 - Improve building box handling with KMLTree/Collada
 - Planar projection
 - API, doc and examples
+- Handle user interaction functions
 
 Next
 - Finalize Oriented Images projection
