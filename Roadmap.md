@@ -1,5 +1,7 @@
 All the work is now done exclusively on iTowns V2.
 
+A detailed milestone can be found [here](https://github.com/iTowns/itowns2/milestone/1)
+
 In progress
 - Optimizing itowns rendering speed
 - General debug ([issues](https://github.com/iTowns/itowns2/issues))
