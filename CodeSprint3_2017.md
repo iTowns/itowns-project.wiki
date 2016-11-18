@@ -1,6 +1,6 @@
 # 3d iTowns Code Sprint
 
-* When : early 2017 - 3 days
+* When : early 2017 - 3 days (Probably 31-1-2nd of February)  
 * Where : IGN, 73 Avenue de Paris, 94160 Saint-Mandé, Ile-de-France ( [here](http://www.openstreetmap.org/#map=19/48.84570/2.42442) / [there](http://tab.geoportail.fr/?c=2.4243301700853386,48.845337231197554&z=19&l0=ORTHOIMAGERY.ORTHOPHOTOS:WMTS(1)&l1=GEOGRAPHICALGRIDSYSTEMS.MAPS:WMTS(1)&permalink=yes) )
 * Where precisely : IGNFab, Building B, 5th Floor ( To be confirmed)
 
@@ -35,6 +35,7 @@ This is a codesprint aimed at preparing the 2.0 release for iTowns
 V2
 - Code
   - [ ] Have a self-contained demo like for V1
+  - [ ] Kill the maximum of issues
   - [ ] Demos, samples, documentation
 - Discussions 
   - [ ] ...
@@ -42,7 +43,7 @@ V2
   - [ ] Improve packaging, tests, CI
 - Project
   - [ ] Communication material
-  - [ ] COmmunication for the release
+  - [ ] Communication for the release
 - [ ] ...
 
 ## Attendees
