@@ -2,7 +2,7 @@ All the work is now done exclusively on iTowns V2.
 
 A detailed milestone can be found [here](https://github.com/iTowns/itowns2/milestone/1)
 
-In progress
+**In progress**
 - Optimizing itowns rendering speed
 - General debug ([issues](https://github.com/iTowns/itowns2/issues))
 - Make clean WFS and WMS providers
@@ -12,7 +12,5 @@ In progress
 - API, doc and examples
 - Handle user interaction functions
 
-Next
-- Finalize Oriented Images projection
-- PointCloud handling (improve Potree for world scale data,...)
-- Large detailed mesh handling
+**Next** (starting January 2017)
+- 3D Tiles - streaming 3D buildings, Oriented images, vector data, point clouds, etc.
