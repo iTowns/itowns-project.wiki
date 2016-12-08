@@ -36,9 +36,7 @@ Commercial support is available:
 Contributing
 ------------
 
-iTowns development currently takes place on [Version 1](https://github.com/iTowns/itowns).
-
-In parallel, work is progressing on the next generation of iTowns, [Version 2](https://github.com/iTowns/itowns2).
+iTowns development currently takes place on the next generation of iTowns, [Version 2](https://github.com/iTowns/itowns2).
 
 For version 1 you can refer to :
 * GitHub issues : https://github.com/iTowns/itowns/issues
