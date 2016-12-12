@@ -1,6 +1,6 @@
 # 3d iTowns Code Sprint
 
-* When : early 2017 - 3 days (Probably 31-1-2nd of February)  
+* When : 24-26 January 2017 - 3 days
 * Where : IGN, 73 Avenue de Paris, 94160 Saint-Mandé, Ile-de-France ( [here](http://www.openstreetmap.org/#map=19/48.84570/2.42442) / [there](http://tab.geoportail.fr/?c=2.4243301700853386,48.845337231197554&z=19&l0=ORTHOIMAGERY.ORTHOPHOTOS:WMTS(1)&l1=GEOGRAPHICALGRIDSYSTEMS.MAPS:WMTS(1)&permalink=yes) )
 * Where precisely : IGNFab, Building B, 5th Floor ( To be confirmed)
 
@@ -50,12 +50,15 @@ V2
 
 Who's coming, what you intend to work on : 
 
-
+| Who | When | Topic(s) |
+| --- | ---- | -------- |
+| Vincent Picavet (Oslandia) | 24-26 | Communication & general org |
+| Addyournamehere| 24-26 | xxx|
 
 ## TODO's
 
 Things we have to organize to make this event happening : 
-- [ ] Find a date ( -> vpi )
+- [x] Find a date ( -> vpi )
 - [ ] Ensure location ( -> Alex ?)
 - [ ] Snacks & coffee ( -> Alex ?)
 - [ ] Secure Internet access ( who ? )
