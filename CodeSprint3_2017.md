@@ -54,6 +54,8 @@ Who's coming, what you intend to work on :
 | --- | ---- | -------- |
 | Vincent Picavet (Oslandia) | 24-26 | Communication & general org |
 | Victor Coindet (IGN) | 24-26 | ? |
+| Christophe Mayet (Géom) | 24-26 | ? |
+| Simon Ledrapier (Géom) | 24-26 | ? |
 | Addyournamehere| 24-26 | xxx|
 
 ## TODO's
