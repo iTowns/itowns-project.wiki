@@ -62,8 +62,8 @@ Who's coming, what you intend to work on :
 
 Things we have to organize to make this event happening : 
 - [x] Find a date ( -> vpi )
-- [ ] Ensure location ( -> Alex ?)
-- [ ] Snacks & coffee ( -> Alex ?)
+- [x] Ensure location ( -> Alex ?)
+- [x] Snacks & coffee ( -> Alex ?)
 - [ ] Secure Internet access ( who ? )
 - [ ] T-shirts, stickers &| other marketing items ? ( -> Alexandre & IGN communication)
 
