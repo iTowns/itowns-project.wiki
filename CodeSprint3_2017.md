@@ -56,6 +56,7 @@ Who's coming, what you intend to work on :
 | Victor Coindet (IGN) | 24-26 | ? |
 | Christophe Mayet (Géom) | 24-26 | ? |
 | Simon Ledrapier (Géom) | 24-26 | ? |
+| Augustin Trancart (Oslandia) | 24-26 | coding and coding ;-) |
 | Addyournamehere| 24-26 | xxx|
 
 ## TODO's
