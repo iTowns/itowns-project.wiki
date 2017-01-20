@@ -57,15 +57,16 @@ Who's coming, what you intend to work on :
 | Christophe Mayet (Géom) | 24-26 | ? |
 | Simon Ledrapier (Géom) | 24-26 | ? |
 | Augustin Trancart (Oslandia) | 24-26 | coding and coding ;-) |
+| Gérald Choqueux| 24-26 | coding|
 | Addyournamehere| 24-26 | xxx|
 
 ## TODO's
 
 Things we have to organize to make this event happening : 
 - [x] Find a date ( -> vpi )
-- [x] Ensure location ( -> Alex ?)
-- [x] Snacks & coffee ( -> Alex ?)
-- [ ] Secure Internet access ( who ? )
+- [x] Ensure location (Mirella)
+- [x] Snacks & coffee (Mirella)
+- [x] Secure Internet access (Mirella)
 - [ ] T-shirts, stickers &| other marketing items ? ( -> Alexandre & IGN communication)
 
 ## FAQ
