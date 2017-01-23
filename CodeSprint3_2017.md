@@ -58,15 +58,15 @@ Who's coming, what you intend to work on :
 | Simon Ledrapier (Géom) | 24-26 | ? |
 | Augustin Trancart (Oslandia) | 24-26 | coding and coding ;-) |
 | Gérald Choqueux| 24-26 | coding|
-| Addyournamehere| 24-26 | xxx|
+| Mirela Konini| 24,26 | Automate testing |
 
 ## TODO's
 
 Things we have to organize to make this event happening : 
 - [x] Find a date ( -> vpi )
 - [x] Ensure location (Mirela/Alexandre)
-- [x] Snacks & coffee (Mirela)
-- [x] Secure Internet access (Mirela)
+- [x] Snacks & coffee (Mirela/Alexandre)
+- [x] Secure Internet access (Mirela/Alexandre)
 - [ ] T-shirts, stickers &| other marketing items ? ( -> Alexandre & IGN communication)
 
 ## FAQ
