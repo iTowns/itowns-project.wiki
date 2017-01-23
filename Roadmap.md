@@ -14,3 +14,4 @@ A detailed milestone can be found [here](https://github.com/iTowns/itowns2/miles
 
 **Next** (starting January 2017)
 - 3D Tiles - streaming 3D buildings, Oriented images, vector data, point clouds, etc.
+- BIM 
