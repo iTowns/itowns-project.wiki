@@ -31,8 +31,8 @@ Getting there
 ## Main Goals Code Sprint
 
 This is a codesprint aimed at preparing the 2.0 release for iTowns
-
-V2
+see codesprint [Project](https://github.com/iTowns/itowns2/projects/4)
+V 2.0
 - Code
   - [ ] Have a self-contained demo like for V1
   - [ ] Kill the maximum of issues
