@@ -59,6 +59,7 @@ Who's coming, what you intend to work on :
 | Augustin Trancart (Oslandia) | 24-26 | coding and coding ;-) |
 | Gérald Choqueux| 24-26 | coding|
 | Mirela Konini| 24,26 | Automate testing |
+| Jérémy Gaillard (Oslandia) | 24-26 | coding |
 
 ## TODO's
 
