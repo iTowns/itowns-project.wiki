@@ -64,9 +64,9 @@ Who's coming, what you intend to work on :
 
 Things we have to organize to make this event happening : 
 - [x] Find a date ( -> vpi )
-- [x] Ensure location (Mirella)
-- [x] Snacks & coffee (Mirella)
-- [x] Secure Internet access (Mirella)
+- [x] Ensure location (Mirela/Alexandre)
+- [x] Snacks & coffee (Mirela)
+- [x] Secure Internet access (Mirela)
 - [ ] T-shirts, stickers &| other marketing items ? ( -> Alexandre & IGN communication)
 
 ## FAQ
