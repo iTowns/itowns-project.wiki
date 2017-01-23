@@ -61,6 +61,9 @@ Who's coming, what you intend to work on :
 | Mirela Konini| 24,26 | Automate testing |
 | Jérémy Gaillard (Oslandia) | 24-26 | coding 
 | Pierre-Eric Pelloux-Prayer (Oslandia) | 24-26 | coding |
+| Alexandre Devaux (IGN) | 24-26 | coding |
+| Mathieu Bredif (IGN) | 24-26 | coding  |
+| Quoc-Dinh Nguyen (IGN) | 24-26 | coding |
 
 ## TODO's
 
