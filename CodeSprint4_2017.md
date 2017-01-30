@@ -43,9 +43,9 @@ Who's coming, what you intend to work on :
 
 Things we have to organize to make this event happening : 
 - [ ] Find a date ( -> TBD )
-- [ ] Ensure location (Mirela/Alexandre)
-- [ ] Snacks & coffee (Mirela/Alexandre)
-- [ ] Secure Internet access (Mirela/Alexandre)
+- [ ] Ensure location (Alexandre)
+- [ ] Snacks & coffee (Alexandre)
+- [ ] Secure Internet access (Alexandre)
   - [ ] Ensure open ports : 8888 (HTTP), 6667 (IRC), 22 (SSH), 10022 (Oslandia GitLab)
 - [ ] T-shirts, stickers &| other marketing items ? ( -> Alexandre & IGN communication)
 
