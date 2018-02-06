@@ -45,7 +45,7 @@ Who's coming, what you intend to work on :
 Things we have to organize to make this event happening : 
 
 - [ ] Secure Internet access 
-- [ ] Ensure open ports : 8888 (HTTP), 6667 (IRC), 22 (SSH), 10022 (Oslandia GitLab)
+- [ ] Ensure open ports : 8888 (HTTP), 6667 and 6697 (IRC), 22 (SSH), 10022 (Oslandia GitLab)
 
 
 ## FAQ
