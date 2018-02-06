@@ -38,6 +38,7 @@ Who's coming, what you intend to work on :
 | Who | When | Topic(s) |
 | --- | ---- | -------- |
 | John Doe | 01-02 | |
+| Augustin Trancart | at least until Tuesday night | getCap, some review, idk... |
 
 ## TODO's
 
