@@ -21,7 +21,7 @@ Getting there
 
 ## What you need to bring
  
-* A laptop with working JS environment
+* A laptop with working JS environment (node lts or stable)
 * Plugs, RJ45 cable (WIFI should be functional)
 * Your ID ( Vigipirate )
 * coding rage
