@@ -1,10 +1,10 @@
 # 4th iTowns Code Sprint
 
-* When : TBD
-* Where : IGN, 73 Avenue de Paris, 94160 Saint-Mandé, Ile-de-France ( [here](http://www.openstreetmap.org/#map=19/48.84570/2.42442) / [there](http://tab.geoportail.fr/?c=2.4243301700853386,48.845337231197554&z=19&l0=ORTHOIMAGERY.ORTHOPHOTOS:WMTS(1)&l1=GEOGRAPHICALGRIDSYSTEMS.MAPS:WMTS(1)&permalink=yes) ) ( to be confirmed )
+* When : 26 to 28 March 2018
+* Where : IGN, 73 Avenue de Paris, 94160 Saint-Mandé, Ile-de-France 
 * Where precisely : IGNFab, Building B, 5th Floor ( To be confirmed)
 
-## Planning
+## Items
 
 * TBD
 
@@ -42,12 +42,10 @@ Who's coming, what you intend to work on :
 ## TODO's
 
 Things we have to organize to make this event happening : 
-- [ ] Find a date ( -> TBD )
-- [ ] Ensure location (Alexandre)
-- [ ] Snacks & coffee (Alexandre)
-- [ ] Secure Internet access (Alexandre)
-  - [ ] Ensure open ports : 8888 (HTTP), 6667 (IRC), 22 (SSH), 10022 (Oslandia GitLab)
-- [ ] T-shirts, stickers &| other marketing items ? ( -> Alexandre & IGN communication)
+
+- [ ] Secure Internet access 
+- [ ] Ensure open ports : 8888 (HTTP), 6667 (IRC), 22 (SSH), 10022 (Oslandia GitLab)
+
 
 ## FAQ
 
