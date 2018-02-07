@@ -2,7 +2,7 @@
 
 * When : 26 to 28 March 2018
 * Where : IGN, 73 Avenue de Paris, 94160 Saint-Mandé, Ile-de-France 
-* Where precisely : IGNFab, Building B, 5th Floor ( To be confirmed)
+* Where precisely : IGNFab, Building B, 5th Floor
 
 ## Items
 
