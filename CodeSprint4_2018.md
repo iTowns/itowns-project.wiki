@@ -22,9 +22,8 @@ Getting there
 ## What you need to bring
  
 * A laptop with working JS environment (node lts or stable)
-* Plugs, RJ45 cable (WIFI should be functional)
 * Your ID ( Vigipirate )
-* coding rage
+* Coding rage
 * Good mood :-)
 
 ## Main Goals Code Sprint
@@ -46,7 +45,8 @@ Who's coming, what you intend to work on :
 Things we have to organize to make this event happening : 
 
 - [ ] Secure Internet access 
-- [ ] Ensure open ports : 8888 (HTTP), 6667 and 6697 (IRC), 22 (SSH), 10022 (Oslandia GitLab)
+- [ ] Ensure open ports : 8888 (HTTP), 6667 and 6697 (IRC), 22 (SSH)
+- [ ] Add your port here : ...
 
 
 ## FAQ
