@@ -46,7 +46,7 @@ Things we have to organize to make this event happening :
 
 - [ ] Secure Internet access 
 - [ ] Ensure open ports : 8888 (HTTP), 6667 and 6697 (IRC), 22 (SSH)
-- [ ] Add your port here : ...
+- [ ] Add your requirements here : ...
 
 
 ## FAQ
