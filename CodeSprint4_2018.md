@@ -38,7 +38,7 @@ Who's coming, what you intend to work on :
 | --- | ---- | -------- |
 | John Doe | 01-02 | |
 | Augustin Trancart | at least until Tuesday night | getCap, some review, idk... |
-| Adrien Berthet | each day | vector tile, texture atlas, mime type, get capabilities |
+| Adrien Berthet | each day | vector tile, texture atlas, mime type, get capabilities... also discussing things like opensource governance, release management etc |
 
 ## TODO's
 
