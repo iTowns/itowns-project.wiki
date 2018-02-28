@@ -17,17 +17,13 @@ The latest version provides the following features :
 * Load and display 3D textured models (B3D, 3DS).
 * Simple API interface.
 
-French IGN provides a sample dataset, which can be viewed on the iTowns demo :
-
-http://itowns.github.io/itowns
-
 You can find iTowns releases here :
 
 https://github.com/iTowns/itowns/tags
 
 ## OpenSource
 
-From 2016 iTowns become an OpenSource project, opened to contributions from anyone in the community. A PSC has been formed, with [Alexandre Devaux] (alexandre.devaux@ign.fr) as chair.
+From 2016 iTowns become an OpenSource project, opened to contributions from anyone in the community. A PSC has been formed, with [Alexandre Devaux](alexandre.devaux@ign.fr) as chair.
 You can fork the [project on GitHub](https://github.com/iTowns/itowns) and send Pull Request, and we will be pleased to integrate them. Do not hesitate to consult iTowns [Contribor's guideline](https://github.com/iTowns/itowns/blob/master/CONTRIBUTING.md) for general informations on how to contribute.
 
 Periodically iTowns project held a codesprint, hosted by IGNFab in Paris. To have informations about the next one and the subjects please visit the [iTowns wiki](https://github.com/iTowns/itowns-project/wiki)
@@ -38,7 +34,7 @@ This collaboration has been fruitful, and is a good kick-off for all developers 
 
 iTowns is an original work from French IGN, MATIS research laboratory. It has been funded through various research programs involving the French National Research Agency, Cap Digital, UPMC, Mines ParisTec, CNRS, LCPC.
 
-iTowns is currently maintained by IGN ( http://www.ign.fr ) and Oslandia ( http://www.oslandia.com ).
+iTowns is currently maintained by [IGN](marketingpro@ign.fr) and [Oslandia](infos+itowns@oslandia.com).
 
 If you need more information and support, please contact 
-[Alexandre Devaux] (alexandre.devaux@ign.fr). 
+[Alexandre Devaux](alexandre.devaux@ign.fr). 
