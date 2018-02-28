@@ -5,9 +5,9 @@ This is the main place for collaborative knowledge base.
 
 You will find information here about : 
 
-* [[iTowns Releases|ReleaseV1.0.md]]
+* [iTowns Releases](https://github.com/iTowns/itowns/tags)
 
-* [iTowns Roadmap](https://github.com/iTowns/itowns/tags)
+* [iTowns Roadmap](https://github.com/iTowns/itowns-project/wiki/Roadmap)
 
 
 Support
