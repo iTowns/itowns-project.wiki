@@ -22,6 +22,7 @@ Getting there
 ## What you need to bring
  
 * A laptop with working JS environment (node lts or stable)
+  -> **Send your MAC ADDRESS for WIFI access to alexandre.devaux@ign.fr**
 * Your ID ( Vigipirate )
 * Coding rage
 * Good mood :-)
