@@ -6,6 +6,8 @@
 
 ## Items
 
+* Architecture roadmap : modularity of providers/formats/features/symbolizers
+* Documentation of best practices : quickstarts for new projects (with itowns as 1) a js bundle, 2) a npm module, 3) a fork that needs modification in the itowns sources), including instructions to set up the corresponding gh-pages demo site.
 * TBD
 
 ## Location
@@ -37,11 +39,11 @@ Who's coming, what you intend to work on :
 
 | Who | When | Topic(s) |
 | --- | ---- | -------- |
-| John Doe | 01-02 | |
 | Augustin Trancart | at least until Tuesday night | getCap, some review, idk... |
 | Adrien Berthet | each day | vector tile, texture atlas, mime type, get capabilities... also discussing things like opensource governance, release management etc |
 | Pierre-Eric Pelloux-Prayer|  each day | vector tiles |
 | Guillaume Liegard | each day | oriented images, immersive view |
+| Mathieu Brédif | Monday | Architecture roadmap, quickstart, oriented images  |
 
 ## TODO's
 
