@@ -31,7 +31,8 @@ Getting there
 
 ## Main Goals Code Sprint
 
-TBD
+* Oriented images global design setup ?
+* TBD ...
 
 ## Attendees
 
@@ -44,6 +45,7 @@ Who's coming, what you intend to work on :
 | Pierre-Eric Pelloux-Prayer|  each day | vector tiles |
 | Guillaume Liegard | each day | oriented images, immersive view |
 | Mathieu Brédif | Monday | Architecture roadmap, quickstart, oriented images  |
+| Vincent Picavet | Monday | global project management, strategy, use cases... |
 
 ## TODO's
 
