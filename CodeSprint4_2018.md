@@ -46,7 +46,7 @@ Who's coming, what you intend to work on :
 | Guillaume Liegard | each day | oriented images, immersive view |
 | Mathieu Brédif | Monday | Architecture roadmap, quickstart, oriented images  |
 | Vincent Picavet | Monday | global project management, strategy, use cases... |
-
+| Alexandre Devaux | ~each day | global project management, strategy, use cases, archi... |
 ## TODO's
 
 Things we have to organize to make this event happening : 
