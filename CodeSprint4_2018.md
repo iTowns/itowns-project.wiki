@@ -8,6 +8,7 @@
 
 * Architecture roadmap : modularity of providers/formats/features/symbolizers
 * Documentation of best practices : quickstarts for new projects (with itowns as 1) a js bundle, 2) a npm module, 3) a fork that needs modification in the itowns sources), including instructions to set up the corresponding gh-pages demo site.
+* Projective texturing Roadmap
 * TBD
 
 ## Location
@@ -47,6 +48,7 @@ Who's coming, what you intend to work on :
 | Mathieu Brédif | Monday | Architecture roadmap, quickstart, oriented images  |
 | Vincent Picavet | Monday | global project management, strategy, use cases... |
 | Alexandre Devaux | ~each day | global project management, strategy, use cases, archi... |
+
 ## TODO's
 
 Things we have to organize to make this event happening : 
