@@ -48,6 +48,7 @@ Who's coming, what you intend to work on :
 | Mathieu Brédif | Monday | Architecture roadmap, quickstart, oriented images  |
 | Vincent Picavet | Monday | global project management, strategy, use cases... |
 | Alexandre Devaux | ~each day | global project management, strategy, use cases, archi... |
+| Gérald Choqueux | each day | perf, architecture, refacto controls |
 
 ## TODO's
 
