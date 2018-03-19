@@ -6,7 +6,9 @@
 
 ## Items
 
+* 3D Tiles
 * Architecture roadmap : modularity of providers/formats/features/symbolizers
+* Immersive navigation
 * Documentation of best practices : quickstarts for new projects (with itowns as 1) a js bundle, 2) a npm module, 3) a fork that needs modification in the itowns sources), including instructions to set up the corresponding gh-pages demo site.
 * Projective texturing Roadmap
 * TBD
