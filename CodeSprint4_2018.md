@@ -4,6 +4,22 @@
 * Where : IGN, 73 Avenue de Paris, 94160 Saint-Mandé, Ile-de-France 
 * Where precisely : IGNFab, Building B, 5th Floor
 
+# Planning
+All days: 10:00 - 5:00 pm 
+* Day one : 10:00 - 11:00 Introduction | On Going projects
+    * 10 min presentation from 3 student projects using iTowns 
+    * 10 min presentation of current IGN Projects using iTowns 
+    * n min presentation from Oslandia
+    * n min presentation from LIRIS
+    * Anyone wanting to share its work/needs!
+
+* Day one : 11:00 - 12:30 Where are we | Where do we go | Project ideas
+   * What are the actual features available today? How deep in 3D Tiles standard, etc? 
+   * Discussion on the Roadmap
+   * How to improve the overall project visibility/clarity/community
+
+* From then: Code :)
+
 ## Items
 
 * 3D Tiles
