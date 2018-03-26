@@ -7,8 +7,7 @@ You will find information here about :
 
 * [iTowns Releases](https://github.com/iTowns/itowns/tags)
 
-* [iTowns Roadmap](https://github.com/iTowns/itowns-project/wiki/Roadmap)
-
+* [iTowns Features, current and ongoing](https://github.com/iTowns/itowns/wiki/Supported-Features)
 
 Support
 -------
