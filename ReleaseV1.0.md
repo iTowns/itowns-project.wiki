@@ -34,7 +34,7 @@ This collaboration has been fruitful, and is a good kick-off for all developers 
 
 iTowns is an original work from French IGN, MATIS research laboratory. It has been funded through various research programs involving the French National Research Agency, Cap Digital, UPMC, Mines ParisTec, CNRS, LCPC.
 
-iTowns is currently maintained by [IGN](marketingpro@ign.fr) and [Oslandia](infos+itowns@oslandia.com).
+iTowns is currently maintained by [IGN](marketingpro@ign.fr).
 
 If you need more information and support, please contact 
 [Alexandre Devaux](alexandre.devaux@ign.fr). 
