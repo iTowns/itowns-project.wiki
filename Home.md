@@ -22,8 +22,6 @@ Commercial support is available:
 
  - with [IGN](http://www.ign.fr) : marketingpro@ign.fr 
 
- - with [Oslandia](http://www.oslandia.com) : infos+itowns@oslandia.com
-
 Contributing
 ------------
 
